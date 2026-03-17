@@ -1,0 +1,6 @@
+kivy
+pandas
+numpy
+joblib
+scikit-learn
+pillow
